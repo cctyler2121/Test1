@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:55:20.574724+00:00",
+  "generated_at": "2026-12-10T19:19:22.635112+00:00",
   "buyer_countries": [
     "AUT",
     "BEL",
@@ -45,7 +45,7 @@
     "72"
   ],
   "date_from": "20240101",
-  "notice_count": 700558,
-  "record_count": 415063,
-  "company_count": 152235
+  "notice_count": 701655,
+  "record_count": 415699,
+  "company_count": 152391
 }
